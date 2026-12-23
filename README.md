@@ -1,4 +1,3 @@
-
 # StudyDeck AI
 
 A platform that helps students study better with AI-powered notes, quizzes, and personalized learning.
