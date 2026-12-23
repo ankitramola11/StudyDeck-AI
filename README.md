@@ -4,7 +4,7 @@ A platform that helps students study better with AI-powered notes, quizzes, and 
 
 ## Overview
 
-Brief introduction to the project.
+StudyDeck AI is designed to make learning easier and more effective. It helps students create notes, practice quizzes, and learn according to their needs using AI.
 
 ## Project Structure
 
